@@ -1,3 +1,3 @@
 capital_pais = {"Espanya": "Madrid", "França": "París", "Itàlia": "Roma"}
-for clau in text.split():
-print("La capital de")
+for pais,capital in capital_pais.items():
+print(f"La capital de {pais} es {capital}")
