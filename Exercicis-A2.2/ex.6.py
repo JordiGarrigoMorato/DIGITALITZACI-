@@ -1,7 +1,9 @@
-frase = input("Escriu una frase : ").lower()
-contador = {}
+frase = input("Introdueix una frase: ")
 
-for paraula in frase.split():
-    contador[paraula] = contador.get(paraula, 0) + 1
+freq = {}
+for paraula in frase.lower().split():
+    paraula = paraula.strip(",.!?;:")
+    if paraula != "":
+        freq[paraula] = freq.get(paraula, 0) + 1
 
-print(contador)
+print(freq)

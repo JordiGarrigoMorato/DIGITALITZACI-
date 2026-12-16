@@ -2,7 +2,7 @@
 #a
 input("Escull un pais: ")
 capital_pais = {"Espanya": "Madrid", "França": "París", "Itàlia": "Roma"}
-pais= "Itàlia" , "Espanya" , "França"
+pais= "Itàlia"
 
 if pais in capital_pais.keys():
     print("la capital de ",pais," és ",capital_pais[pais],"." )

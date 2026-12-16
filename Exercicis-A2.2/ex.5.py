@@ -1,7 +1,6 @@
-palabra= input("Escull una paraula : ").lower()
-contador = {}
+paraula = input ("Introdueix una paraula: ").strip().lower()
 
-for lletra in palabra:
-    contador[lletra]= contador.get(lletra, 0) +1
-
-print (contador)
+comptador = {}
+for lletra in paraula:
+    comptador[lletra] = comptador.get(lletra, 0) + 1
+print(comptador)
